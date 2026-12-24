@@ -42,5 +42,14 @@ public class Repetition {
             count++;
         }
         System.out.println(sum);
+
+        int alter = 5;
+        if (alter < 6) {
+            System.out.println("gratis");
+        } else if (alter < 16) {
+            System.out.println("Kind: 10 CHF");
+        } else if (alter < 65) {
+            System.out.println("Erwachsen: 20 CHF");
+        } else { System.out.println("Senior: 15 CHF");}
     }
 }
