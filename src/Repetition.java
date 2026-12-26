@@ -43,6 +43,7 @@ public class Repetition {
         }
         System.out.println(sum);
 
+        // Practice vom 24.12.2026
         int alter = 5;
         if (alter < 6) {
             System.out.println("gratis");
