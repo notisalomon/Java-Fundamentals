@@ -5,22 +5,9 @@ public class Kino {
         int bezahlterBetrag = 50;
 
         final int RABATT = 5;
-        double preis = 0;
-        // Bonus Übung: Preis pro Stunde berechnen
-        int dauer= 135;
+        int preis = 0;
+        double dauer= (double)135 / 60;
 
-        if (dauer <61) {
-            preis = 10;
-        }
-        else if (dauer < 121) {
-            preis = 20;
-        }
-        else {
-            preis = 30;
-        }
-
-
-        /*
         if (alter < 6) {
             preis = 0;
         }
@@ -32,7 +19,7 @@ public class Kino {
         }
         else {
             preis = 15;
-        } */
+        }
 
         System.out.println("Grundpreis beträgt: " + preis);
 
@@ -42,14 +29,12 @@ public class Kino {
         }
 
         System.out.println("Endgültiger Preis beträgt: " + preis);
-        double rueckgeld=(bezahlterBetrag-preis);
+        System.out.printf("Preis pro h beträgt: %.2f%n", (preis/dauer));
+        int rueckgeld=(bezahlterBetrag-preis);
         System.out.println("Rückgeld beträgt: " + rueckgeld);
 
-        double rest= rueckgeld%10;
-        double noten= (rueckgeld-rest) / 10;
-
-        //double noten= rueckgeld / 10;
-        //double rest= rueckgeld%10;
+        int noten= rueckgeld / 10;
+        int rest= rueckgeld%10;
         System.out.println("Es werden " + noten + " 10-er Noten zurückgegeben");
         System.out.println("Der Rest von Fr. " + rest + " wird in Münzen ausgegeben");
     }
