@@ -8,6 +8,7 @@ public class werkzeugkasten {
         countdown(3);
         System.out.println(max(19, 200));
         System.out.println(max(4, 9, 7));
+        test(0);
     }
 
     public static boolean istGerade(int zahl) {
@@ -81,5 +82,10 @@ public class werkzeugkasten {
 
     public static int max(int n, int c, int b) {
         return max(max(n, c), b);
+    }
+
+    public static void test(int x) {
+        do { System.out.println("Hallo"); x++;}
+        while (x < 3);
     }
 }

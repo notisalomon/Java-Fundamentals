@@ -6,7 +6,6 @@ public class Bankkonto {
         if (saldo < 0) {
             saldo = 0;
         }
-
         this.inhaber = inhaber;
         this.saldo = saldo;
     }
@@ -40,5 +39,17 @@ public class Bankkonto {
     }
 
     public static void main(String[] args) {
+        Bankkonto anna = new Bankkonto("Anna", 100);
+        Bankkonto ben = new Bankkonto("Ben", -50);
+
+        anna.einzahlen(50.5);
+        ben.einzahlen("25.75");
+
+        System.out.println("Abheben 200: " + anna.abheben(200));
+        System.out.println("Abheben 30: " + anna.abheben(30));
+        System.out.printf("Anna: %.2f CHF%n", anna.getSaldo());
+        System.out.printf("Ben: %.2f CHF%n", ben.getSaldo());
+
+
     }
 }
