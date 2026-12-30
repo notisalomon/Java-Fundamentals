@@ -49,7 +49,5 @@ public class Bankkonto {
         System.out.println("Abheben 30: " + anna.abheben(30));
         System.out.printf("Anna: %.2f CHF%n", anna.getSaldo());
         System.out.printf("Ben: %.2f CHF%n", ben.getSaldo());
-
-
     }
 }
